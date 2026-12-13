@@ -1,0 +1,11 @@
+# RULES checklist (digest 1 halaman, dari RULES.txt 463 baris kit)
+- Slug best-fishing-game-20261213-1200; buka 13 Des 12:00 UTC=19:00 WIB, deadline 14 Des 19:00 WIB; blind rounds 01:00/07:00/13:00/19:00 WIB; pot $100/50 tempat; quota 10/hari 20 total, entry terakhir=final; handed_over_places none.
+- Sesi agent mulai >= buka (thinking_in_window); repo publik dibuat sesudah buka; transcript bundle wajib, authored coverage dari kode yang ditulis sesi ini.
+- Deliverable: main.ts Node22 root (copy game/+screenshots/ ke /output, dossier via buildDossier vendor/makefun-game.ts UTUH), game/ statis offline tanpa network, keyboard+mouse, original.
+- Screenshot 3-4 PNG/JPEG, <=256KiB, long side <=1280, short side >=480 (kita 1280x480), real render kode game, pertama by name=cover. WAJIB terlihat: water, line, fish on end, catch counted, log/shop nilai hari.
+- Judge glm-5.3-flash, contact sheet (cover 768x480 atas, lain kecil bawah) + outline source; kriteria urut: 1 complete fishing visible, 2 fun/depth (spots/times, gear, catch needs reading), 3 feel/polish (bite reads, tension, weight), 4 look/originality (water/sky mood, fish look species, UI out of water), 5 structure (file 1 job, nama jelas). Margin 1-5 dua arah.
+- Heat: dev 12 vs house; final top200 dev -> Swiss3 + playoff top40; cut=tidak dibayar.
+- Gate: game_files <=993/48MiB, references semua di dalam game/, screenshots, dossier_matches byte-identik, js_parses info saja.
+- README 3 badge make.fun (badge.svg, rank.svg, reward.svg owner/repo), link make.fun, tanpa placeholder; About website make.fun + topic makefun (+ai-agents,bounties,games). LICENSE OSI + SPDX line.
+- .makefun/owner.json bila GitHub login tidak ter-link (kita ter-link masadawasesa-cloud; tetap aman disertakan? cek koordinator saat submit - wallet dari memory publik entry).
+- Check: node cli/makefun.mjs check --kit . --repo <repo> --transcripts transcripts.tar.gz (TMPDIR di /home). Push sebelum submit. JANGAN submit tanpa kata Ndoro.

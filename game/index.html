@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CLIFFHAVEN: LEVIATHAN LINE — 5 depth zones, 18 species, 6 rig upgrades, one leviathan before dawn</title>
+<style>
+  html, body { margin:0; height:100%; overflow:hidden; background:#0a1420;
+    display:flex; align-items:center; justify-content:center; }
+  #game { display:block; touch-action:none; box-shadow:0 0 60px rgba(0,0,0,.7); }
+  #status { position:absolute; width:1px; height:1px; overflow:hidden;
+    clip-path:inset(50%); white-space:nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="480"
+  aria-label="CLIFFHAVEN LEVIATHAN LINE fishing game: choose a depth zone 1 to 5, hold and release space to cast from the cliff platform, press space when the bobber dips, hold to reel keeping line tension in the green 60 to 80 band, release to give line, sell catches at the hanging market and buy rig upgrades across 7 days until the leviathan"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
