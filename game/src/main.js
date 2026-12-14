@@ -19,28 +19,28 @@ function fit(){
 }
 addEventListener("resize",fit); fit();
 function stageShot(n){
-  g.log=["abyssal cod 38kg — $958","gulper 27kg — $486","oarfish 34kg — $612"];
+  g.log=["pollack 9kg — $29","sea bream 6kg — $29"]; // per-shot log below, no future catches
   if(n===1){ g.day=6; g.dawn=72; g.zone=5; g.leviathan=true; g.state="tension";
     g.tension=92; g.progress=68; g.levHp=.32; g.holding=true; g.catches=9; g.money=4210;
     SPECIES.slice(0,16).forEach(s=>g.speciesSeen.add(s.name));
     g.fish={name:"LEVIATHAN",kg:900,rare:3,depth:4.2,col:"#20344a",len:4};
     g.formula="$958 = 38kg x DEPTH 4.2 x RARE 3 x CLEAN-CATCH 2"; g.formulaUntil=1e9;
-    g.say("raka","IT PULLS BACK — release, then reel!",1e9); }
+    g.say("raka","IT PULLS BACK — release, then reel!",1e9); g.owned.add("rod2"); g.owned.add("rod3"); g.log=["abyssal cod 38kg — $958","gulper 27kg — $486","oarfish 34kg — $612"]; }
   if(n===2){ g.day=3; g.dawn=104; g.zone=3; g.state="tension"; g.tension=72; g.progress=45;
     g.holding=true; g.catches=4; g.money=640;
     SPECIES.slice(0,9).forEach(s=>g.speciesSeen.add(s.name));
     g.fish={name:"hake",kg:16,rare:1,depth:2.4,col:"#a8b8c4",len:1.3}; g.bobber.x=820;
-    g.say("sari","Tahan di hijau — dia lagi ngamuk!",1e9); }
+    g.say("sari","Hold in the green — it is thrashing!",1e9); g.owned.add("rod2"); g.log=["hake 12kg — $41","pollack 9kg — $29","sea bream 6kg — $29"]; }
   if(n===3){ g.day=2; g.dawn=141; g.zone=2; g.state="slack"; g.panel="choice";
     g.catches=3; g.money=210; SPECIES.slice(0,6).forEach(s=>g.speciesSeen.add(s.name));
     g.log=["sea bream 6kg — $29","pollack 9kg — $29","mackerel 5kg — $15"];
-    g.say("bimo","Z2 aman $18, Z4 berisiko $120. Pilih, Nak.",1e9); }
+    g.say("bimo","Z2 safe $18, Z4 risky $120. Choose, kid.",1e9); }
   if(n===4){ g.day=5; g.dawn=166; g.zone=4; g.state="surface"; g.panel="shop";
     g.catches=4; g.money=2896; g.dayTotal=2896;
     SPECIES.slice(0,14).forEach(s=>g.speciesSeen.add(s.name));
     g.lastCatch={name:"snailfish",kg:35,rare:3,depth:4.0,col:"#e2b8c8",len:1.1,val:840,clean:true};
     g.log=["abyssal cod 38kg — $958","snailfish 35kg — $840"];
-    g.say("bimo","DAY 5 TOTAL $2,896 — dinding 14/18!",1e9); }
+    g.say("bimo","DAY 5 TOTAL $2,896 — wall at 14/18!",1e9); ["line","basket","hook","rod2"].forEach(u=>g.owned.add(u)); }
 }
 if(g.shot) stageShot(g.shot);
 // --- scripted demo driver (Motion Gate): drives the same press/release actions a player uses
@@ -90,7 +90,7 @@ canvas.addEventListener("pointerdown",e=>{ initAudio(); const p=toGame(e);
       if(p.x>x&&p.x<x+166&&p.y>y&&p.y<y+44){ buyUpgrade(g,i); return; } }
     g.panel=null; return; }
   if(g.panel==="choice"){ g.zone=p.x<660?2:4; g.panel=null;
-    g.say("sari",g.zone===4?"Z4 DARK. Berani.":"Z2 REEF. Aman."); return; }
+    g.say("sari",g.zone===4?"Z4 DARK. Bold.":"Z2 REEF. Safe."); return; }
   if(p.y<96&&p.x>460&&g.state==="slack"){ g.zone=Math.min(5,Math.max(1,Math.floor((p.x-470)/104)+1)); return; }
   if(p.x<300&&p.y>110&&p.y<200){ g.panel="shop"; return; }        // Pasar Gantung
   if(p.x<220&&p.y>=290&&p.y<360){ g.panel="shop"; return; }       // Balai Catatan log

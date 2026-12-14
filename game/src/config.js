@@ -1,11 +1,11 @@
 // CLIFFHAVEN: LEVIATHAN LINE — data: 5 depth zones, 18 species, 6 rig upgrades.
 export const W = 1280, H = 480;
 export const ZONES = [
-  { id:1, name:"Z1 SURFACE", depth:1.0, metres:"0-200m", wait:[2,6], price:"~$6", risk:"snap LOW", col:"#2e7fa8" },
-  { id:2, name:"Z2 REEF", depth:1.6, metres:"200-600m", wait:[2,6], price:"~$18", risk:"snap LOW", col:"#256b96" },
-  { id:3, name:"Z3 CURRENT", depth:2.4, metres:"600-1500m", wait:[4,9], price:"~$50", risk:"snap MED", col:"#1b4f7d" },
-  { id:4, name:"Z4 DARK", depth:3.4, metres:"1500-2800m", wait:[6,12], price:"~$120 x3", risk:"snap HIGH", col:"#12365e" },
-  { id:5, name:"Z5 HADAL", depth:4.2, metres:"2800-4000m", wait:[6,12], price:"~$180", risk:"snap HIGH", col:"#0a2242" },
+  { id:1, name:"Z1 SURFACE", depth:1.0, metres:"0-200m", wait:[2,6], price:"~$6", risk:"snap LOW", col:"#16324f" },
+  { id:2, name:"Z2 REEF", depth:1.6, metres:"200-600m", wait:[2,6], price:"~$18", risk:"snap LOW", col:"#12283f" },
+  { id:3, name:"Z3 CURRENT", depth:2.4, metres:"600-1500m", wait:[4,9], price:"~$50", risk:"snap MED", col:"#0e1e38" },
+  { id:4, name:"Z4 DARK", depth:3.4, metres:"1500-2800m", wait:[6,12], price:"~$120 x3", risk:"snap HIGH", col:"#0a1626" },
+  { id:5, name:"Z5 HADAL", depth:4.2, metres:"2800-4000m", wait:[6,12], price:"~$180", risk:"snap HIGH", col:"#060a14" },
 ];
 export const SPECIES = [
   ["sprat",1,2,4,1,"#b8d4e2",.7],["mackerel",1,3,6,1.5,"#5fa8a0",1],["mullet",1,2,5,1,"#9fb4a8",.9],["sea bream",1,3,6,1.5,"#d8b46a",.9],
